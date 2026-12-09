@@ -4,5 +4,6 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-> Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
-{: .prompt-tip }
+Ich bin Jens Grote. Hier schreibe ich über AI Stuff, Architektur und was mir sonst noch so einfällt.
+
+Mehr über mich steht in meinem GitHub-Profil: [github.com/JensGrote](https://github.com/JensGrote)
